@@ -214,7 +214,7 @@ server.registerTool(
       "Look up domains on Semrush's public website pages. Returns one row per domain with Authority Score, visits, organic and paid traffic, backlinks, rank, competitors, and keywords. Reads run 20 seconds apart. Semrush has a public page for some domains only.",
     annotations: {
       title: "Get Semrush domain metrics",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
