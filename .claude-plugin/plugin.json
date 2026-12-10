@@ -1,0 +1,49 @@
+{
+  "name": "mamba-semrush-domain-metrics",
+  "displayName": "Semrush Domain Metrics",
+  "version": "1.0.3",
+  "description": "MCP server for Semrush Domain Metrics: public traffic and authority metrics per domain.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/semrush-domain-metrics",
+  "repository": "https://github.com/mambalabsdev/mcp-semrush-domain-metrics",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "semrush",
+    "seo",
+    "domain-authority",
+    "traffic",
+    "backlinks",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/semrush-domain-metrics",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-semrush-domain-metrics/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-semrush-domain-metrics": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-semrush-domain-metrics@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
