@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Semrush Domain Metrics actor on Apify. Semrush public domain metrics as rows.
 
+![Semrush Domain Metrics output sample](docs/screenshots/semrush-domain-metrics.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
