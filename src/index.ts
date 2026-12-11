@@ -222,6 +222,7 @@ server.registerTool(
     inputSchema: {
       domains: z.array(z.string()).optional().describe("Domains or URLs to look up, such as stripe.com. Semrush publishes a page for some domains only: in a test of 30, 15 had one."),
       max_domains: z.number().optional().describe("Text number from 1 to 1000. Default 100. Reads run 20 seconds apart, so 100 domains take about 33 minutes. Set the run timeout to fit."),
+      include_trends: z.boolean().optional().describe("true adds visits_change_3m_pct, organic_traffic_change_3m_pct, backlinks_change_3m_pct, top_competitor, and visits_vs_top_competitor_pct to each domain row, from the same page. No extra read or charge. Default false."),
       max_charge_usd: z.number().optional().describe("Optional. The run stops before a charge that would pass this amount. Summary rows are always returned."),
     },
   },
